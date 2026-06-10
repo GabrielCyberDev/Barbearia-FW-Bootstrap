@@ -1,0 +1,135 @@
+// ======================
+// Variáveis
+// ======================
+
+$gold: #d4af37;
+$black: #121212;
+$light-bg: #f8f9fa;
+$card-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+// ======================
+// Corpo
+// ======================
+
+body {
+    background-color: $light-bg;
+}
+
+// ======================
+// Navbar
+// ======================
+
+.navbar {
+    background-color: $black !important;
+
+    .navbar-brand {
+        font-weight: 700;
+        letter-spacing: 1px;
+    }
+
+    .nav-link {
+        transition: 0.3s;
+
+        &:hover {
+            color: $gold !important;
+        }
+    }
+}
+
+// ======================
+// Banner
+// ======================
+
+#home {
+
+    h1 {
+        font-weight: 700;
+    }
+
+    img {
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, .15);
+    }
+}
+
+// ======================
+// Botão principal
+// ======================
+
+.btn-warning {
+    background-color: $gold;
+    border-color: $gold;
+    color: #000;
+    font-weight: 600;
+
+    &:hover {
+        opacity: .9;
+        transform: translateY(-2px);
+    }
+}
+
+// ======================
+// Cards
+// ======================
+
+.card {
+    border: none;
+    box-shadow: $card-shadow;
+    transition: all .3s ease;
+
+    &:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, .15);
+    }
+
+    .card-title {
+        font-weight: 700;
+    }
+
+    img {
+        height: 250px;
+        object-fit: cover;
+    }
+}
+
+// ======================
+// Títulos
+// ======================
+
+h1,
+h2,
+h5 {
+    font-weight: 700;
+}
+
+// ======================
+// Carousel
+// ======================
+
+.carousel-item {
+    min-height: 120px;
+
+    h5 {
+        color: $gold;
+    }
+}
+
+// ======================
+// Formulário
+// ======================
+
+.form-control {
+
+    &:focus {
+        border-color: $gold;
+        box-shadow: 0 0 0 .25rem rgba(212, 175, 55, .25);
+    }
+}
+
+// ======================
+// Rodapé
+// ======================
+
+footer {
+    background-color: $black !important;
+}

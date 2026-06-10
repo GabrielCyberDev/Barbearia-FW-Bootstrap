@@ -1,0 +1,77 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.navbar {
+  background-color: #121212 !important;
+}
+.navbar .navbar-brand {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.navbar .nav-link {
+  transition: 0.3s;
+}
+.navbar .nav-link:hover {
+  color: #d4af37 !important;
+}
+
+#home h1 {
+  font-weight: 700;
+}
+#home img {
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.btn-warning {
+  background-color: #d4af37;
+  border-color: #d4af37;
+  color: #000;
+  font-weight: 600;
+}
+.btn-warning:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.card {
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+.card .card-title {
+  font-weight: 700;
+}
+.card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+h1,
+h2,
+h5 {
+  font-weight: 700;
+}
+
+.carousel-item {
+  min-height: 120px;
+}
+.carousel-item h5 {
+  color: #d4af37;
+}
+
+.form-control:focus {
+  border-color: #d4af37;
+  box-shadow: 0 0 0 0.25rem rgba(212, 175, 55, 0.25);
+}
+
+footer {
+  background-color: #121212 !important;
+}
+
+/*# sourceMappingURL=estilos.css.map */
